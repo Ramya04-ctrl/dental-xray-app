@@ -1,0 +1,7 @@
+numpy
+pandas
+opencv-python-headless
+pillow
+reportlab
+streamlit>=1.50
+tensorflow-cpu==2.21.0

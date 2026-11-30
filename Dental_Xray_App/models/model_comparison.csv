@@ -1,0 +1,5 @@
+Model,Accuracy,Macro-F1
+SVM (ML),0.661,0.618
+MobileNetV2 (DL),0.578,0.587
+Random Forest (ML),0.587,0.36
+Custom CNN (DL),0.266,0.244
